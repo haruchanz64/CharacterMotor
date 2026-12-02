@@ -12,7 +12,7 @@ Barebones modular character controller framework for Unity. It provides minimal 
 - **Camera and orientation agnostic (`IMovementReferenceFrame`):** 3D motors project planar input through `TransformReferenceFrame` against an assignable `ReferenceTransform` (Cinemachine pivot, standard `Camera`, or custom rig) and fall back to `Camera.main` when unassigned. `MotorInput.Look` exposes optional look delta for custom camera scripts.
 - **Pluggable input (`ICharacterInputSource`):** Decouples locomotion from hardware devices so player input, AI agents, replays, or networked controllers drive the same motor via `SetInput` or a bound source. Ships with `LegacyInputSource` and an optional `NewInputSystemSource` compiled via `versionDefines` when `com.unity.inputsystem` is installed.
 - **Reusable configuration (`MotorConfigAsset`):** Tune locomotion parameters inline on the motor or share a `MotorConfigAsset` ScriptableObject across multiple characters (`Default3D`, `DefaultPlatformer2D`, and `DefaultTopDown2D` presets).
-- **UI Toolkit inspection and rig setup:** Includes a UI Toolkit custom inspector (`CharacterMotorInspector`), a Play Mode `MotorDebuggerWindow` (`Tools > Haru > Gameplay > Locomotion > Motor Debugger`) with live module toggles and telemetry, and rig creation menus under `GameObject > Haru.Locomotion`.
+- **UI Toolkit inspection and rig setup:** Includes a UI Toolkit custom inspector (`CharacterMotorInspector`), a Play Mode `MotorDebuggerWindow` (`Tools > Locomotion > Motor Debugger`) with live module toggles and telemetry, and rig creation menus under `GameObject > Haru.Locomotion`.
 
 ## Requirements
 
@@ -50,7 +50,7 @@ Add the package path to `Packages/manifest.json`:
 2. Attach `NewInputSystemSource` (from `Haru.Locomotion.InputSystemBridge`, if `com.unity.inputsystem` is installed) or `LegacyInputSource` (from `Haru.Locomotion.Input`) to the same GameObject. Motors automatically discover sibling `ICharacterInputSource` and `IMotorModule` components on `Awake` when `autoDiscoverComponents` is enabled.
 3. For 3D rigs, assign your camera or Cinemachine pivot to `Reference Transform` on the motor, or leave it empty to fall back to `Camera.main`.
 4. *(Optional)* Create a shared config asset via **Assets > Create > Locomotion > Motor Config** and assign it to `Config Asset` to override inline settings.
-5. Enter Play Mode and open **Tools > Haru > Gameplay > Locomotion > Motor Debugger** to inspect velocity, slope angle, grounded state, and toggle attached modules live.
+5. Enter Play Mode and open **Tools > Locomotion > Motor Debugger** to inspect velocity, slope angle, grounded state, and toggle attached modules live.
 
 ## Core concepts
 

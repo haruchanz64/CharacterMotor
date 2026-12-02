@@ -1,7 +1,7 @@
 using System;
 using UnityEngine;
 
-namespace CharacterMotor.Core
+namespace Haru.Locomotion.Core
 {
     /// <summary>Physics dimension used by a motor backend.</summary>
     public enum MotorDimension
@@ -12,7 +12,7 @@ namespace CharacterMotor.Core
         Mode2D = 1
     }
 
-    /// <summary>Locomotion style used by <see cref="CharacterMotor.Motors.RigidbodyMotor2D"/>.</summary>
+    /// <summary>Locomotion style used by <see cref="Haru.Locomotion.Motors.RigidbodyMotor2D"/>.</summary>
     public enum Motor2DMode
     {
         /// <summary>Side-scrolling movement along X with gravity and jumping on Y.</summary>

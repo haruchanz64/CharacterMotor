@@ -1,7 +1,7 @@
-using CharacterMotor.Core;
+using Haru.Locomotion.Core;
 using UnityEngine;
 
-namespace CharacterMotor.Motors
+namespace Haru.Locomotion.Motors
 {
     /// <summary>
     /// Barebones 2D motor backend built on Unity's Rigidbody2D (FixedUpdate + Unity 6 linearVelocity).

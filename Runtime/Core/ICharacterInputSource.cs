@@ -1,4 +1,4 @@
-namespace CharacterMotor.Core
+namespace Haru.Locomotion.Core
 {
     /// <summary>
     /// Implement to feed player, AI, replay, or networked inputs into any ICharacterMotor.

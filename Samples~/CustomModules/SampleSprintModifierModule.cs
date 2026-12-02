@@ -1,7 +1,7 @@
-using CharacterMotor.Core;
+using Haru.Locomotion.Core;
 using UnityEngine;
 
-namespace CharacterMotor.Samples
+namespace Haru.Locomotion.Samples
 {
     /// <summary>
     /// Example IMotorModule multiplying planar velocity while ActionMask bit 0 (e.g. Shift) is held.

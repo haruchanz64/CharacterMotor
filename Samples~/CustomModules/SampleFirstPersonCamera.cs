@@ -1,8 +1,8 @@
-using CharacterMotor.Core;
-using CharacterMotor.Motors;
+using Haru.Locomotion.Core;
+using Haru.Locomotion.Motors;
 using UnityEngine;
 
-namespace CharacterMotor.Samples
+namespace Haru.Locomotion.Samples
 {
     /// <summary>
     /// Barebones first-person camera controller that consumes MotorInput.Look from an ICharacterInputSource

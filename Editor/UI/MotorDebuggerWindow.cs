@@ -1,12 +1,12 @@
 using System.Collections.Generic;
-using CharacterMotor.Core;
-using CharacterMotor.Editor.Inspectors;
-using CharacterMotor.Motors;
+using Haru.Locomotion.Core;
+using Haru.Locomotion.Editor.Inspectors;
+using Haru.Locomotion.Motors;
 using UnityEditor;
 using UnityEngine;
 using UnityEngine.UIElements;
 
-namespace CharacterMotor.Editor.UI
+namespace Haru.Locomotion.Editor.UI
 {
     /// <summary>
     /// Lean UI Toolkit debugger displaying live state and toggleable IMotorModule pipelines
@@ -22,7 +22,7 @@ namespace CharacterMotor.Editor.UI
         private int _selectedIndex;
 
         /// <summary>Opens or focuses the Motor Debugger Editor window.</summary>
-        [MenuItem("Tools/HaruChanZ64/Gameplay/CharacterMotor/Motor Debugger", false, 130)]
+        [MenuItem("Tools/Haru/Gameplay/Locomotion/Motor Debugger", false, 130)]
         public static void ShowWindow()
         {
             var window = GetWindow<MotorDebuggerWindow>("Motor Debugger");
@@ -68,7 +68,7 @@ namespace CharacterMotor.Editor.UI
             badgeRow.Add(_dimensionBadge);
             topCard.Add(badgeRow);
 
-            _telemetryLabel = new Label("Enter Play Mode with an active CharacterMotor component.");
+            _telemetryLabel = new Label("Enter Play Mode with an active Haru.Locomotion component.");
             _telemetryLabel.AddToClassList("cm-mono");
             _telemetryLabel.style.marginTop = 6f;
             topCard.Add(_telemetryLabel);

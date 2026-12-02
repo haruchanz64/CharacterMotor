@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace CharacterMotor.Core
+namespace Haru.Locomotion.Core
 {
     /// <summary>
     /// Pure C# deterministic locomotion pipeline shared by all 2D and 3D motor backends.

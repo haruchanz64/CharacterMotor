@@ -1,4 +1,4 @@
-# CharacterMotor
+# Haru.Locomotion
 
 Barebones modular character controller framework for Unity. It provides minimal locomotion contracts and three swappable physics backends (`CharacterController`, `Rigidbody`, and `Rigidbody2D`), leaving genre-specific mechanics such as dashing, coyote time, crouching, or climbing to developer-written `IMotorModule` plugins.
 
@@ -12,13 +12,13 @@ Barebones modular character controller framework for Unity. It provides minimal 
 - **Camera and orientation agnostic (`IMovementReferenceFrame`):** 3D motors project planar input through `TransformReferenceFrame` against an assignable `ReferenceTransform` (Cinemachine pivot, standard `Camera`, or custom rig) and fall back to `Camera.main` when unassigned. `MotorInput.Look` exposes optional look delta for custom camera scripts.
 - **Pluggable input (`ICharacterInputSource`):** Decouples locomotion from hardware devices so player input, AI agents, replays, or networked controllers drive the same motor via `SetInput` or a bound source. Ships with `LegacyInputSource` and an optional `NewInputSystemSource` compiled via `versionDefines` when `com.unity.inputsystem` is installed.
 - **Reusable configuration (`MotorConfigAsset`):** Tune locomotion parameters inline on the motor or share a `MotorConfigAsset` ScriptableObject across multiple characters (`Default3D`, `DefaultPlatformer2D`, and `DefaultTopDown2D` presets).
-- **UI Toolkit inspection and rig setup:** Includes a UI Toolkit custom inspector (`CharacterMotorInspector`), a Play Mode `MotorDebuggerWindow` (`Tools > HaruChanZ64 > Gameplay > CharacterMotor > Motor Debugger`) with live module toggles and telemetry, and rig creation menus under `GameObject > CharacterMotor`.
+- **UI Toolkit inspection and rig setup:** Includes a UI Toolkit custom inspector (`CharacterMotorInspector`), a Play Mode `MotorDebuggerWindow` (`Tools > Haru > Gameplay > Locomotion > Motor Debugger`) with live module toggles and telemetry, and rig creation menus under `GameObject > Haru.Locomotion`.
 
 ## Requirements
 
 - Unity `6000.0` or newer
 - Zero required external dependencies
-- Optional: `com.unity.inputsystem` (`1.0.0+`) to compile `CharacterMotor.InputSystem` (`NewInputSystemSource`) automatically via `CHARACTER_MOTOR_INPUT_SYSTEM`
+- Optional: `com.unity.inputsystem` (`1.0.0+`) to compile `Haru.Locomotion.InputSystem` (`NewInputSystemSource`) automatically via `CHARACTER_MOTOR_INPUT_SYSTEM`
 
 ## Installation
 
@@ -29,7 +29,7 @@ Barebones modular character controller framework for Unity. It provides minimal 
 3. Enter:
 
 ```text
-https://github.com/haruchanz64/CharacterMotor.git
+https://github.com/haruchanz64/Haru.Locomotion.git
 ```
 
 ### Local package
@@ -39,18 +39,18 @@ Add the package path to `Packages/manifest.json`:
 ```json
 {
   "dependencies": {
-    "com.haruchanz64.character-motor": "file:../Plugins/CharacterMotor"
+    "com.haruchanz64.locomotion": "file:../Plugins/Haru.Locomotion"
   }
 }
 ```
 
 ## Quick start
 
-1. Create a preconfigured rig from **GameObject > CharacterMotor** (`3D CharacterController Rig`, `3D Rigidbody Rig`, `2D Platformer Rig (Rigidbody2D)`, or `2D Top-Down Rig (Rigidbody2D)`).
-2. Attach `NewInputSystemSource` (from `CharacterMotor.InputSystemBridge`, if `com.unity.inputsystem` is installed) or `LegacyInputSource` (from `CharacterMotor.Input`) to the same GameObject. Motors automatically discover sibling `ICharacterInputSource` and `IMotorModule` components on `Awake` when `autoDiscoverComponents` is enabled.
+1. Create a preconfigured rig from **GameObject > Haru.Locomotion** (`3D CharacterController Rig`, `3D Rigidbody Rig`, `2D Platformer Rig (Rigidbody2D)`, or `2D Top-Down Rig (Rigidbody2D)`).
+2. Attach `NewInputSystemSource` (from `Haru.Locomotion.InputSystemBridge`, if `com.unity.inputsystem` is installed) or `LegacyInputSource` (from `Haru.Locomotion.Input`) to the same GameObject. Motors automatically discover sibling `ICharacterInputSource` and `IMotorModule` components on `Awake` when `autoDiscoverComponents` is enabled.
 3. For 3D rigs, assign your camera or Cinemachine pivot to `Reference Transform` on the motor, or leave it empty to fall back to `Camera.main`.
-4. *(Optional)* Create a shared config asset via **Assets > Create > CharacterMotor > Motor Config** and assign it to `Config Asset` to override inline settings.
-5. Enter Play Mode and open **Tools > HaruChanZ64 > Gameplay > CharacterMotor > Motor Debugger** to inspect velocity, slope angle, grounded state, and toggle attached modules live.
+4. *(Optional)* Create a shared config asset via **Assets > Create > Locomotion > Motor Config** and assign it to `Config Asset` to override inline settings.
+5. Enter Play Mode and open **Tools > Haru > Gameplay > Locomotion > Motor Debugger** to inspect velocity, slope angle, grounded state, and toggle attached modules live.
 
 ## Core concepts
 
@@ -74,7 +74,7 @@ Each call to `Step(deltaTime)` resolves grounding and input, builds a mutable `M
 Subclass `MotorModuleBehaviour` to expose parameters in the Inspector and have the motor auto-discover the component on `Awake`:
 
 ```csharp
-using CharacterMotor.Core;
+using Haru.Locomotion.Core;
 using UnityEngine;
 
 public sealed class SpeedBoostModule : MotorModuleBehaviour
@@ -98,8 +98,8 @@ Pure C# modules implementing `IMotorModule` directly can be attached and removed
 Call `SetInput` before a motor step to override any bound `ICharacterInputSource` for that tick, and subscribe to motor events for animation or audio triggers:
 
 ```csharp
-using CharacterMotor.Core;
-using CharacterMotor.Motors;
+using Haru.Locomotion.Core;
+using Haru.Locomotion.Motors;
 using UnityEngine;
 
 public sealed class PatrolAgent : MonoBehaviour
@@ -148,7 +148,7 @@ public sealed class PatrolAgent : MonoBehaviour
 Implement `IMovementReferenceFrame` for fixed isometric angles, spline cameras, or custom gravity planes, and pass it to `motor.SetReferenceFrame(...)`:
 
 ```csharp
-using CharacterMotor.Core;
+using Haru.Locomotion.Core;
 using UnityEngine;
 
 public sealed class IsometricReferenceFrame : IMovementReferenceFrame
@@ -169,12 +169,12 @@ public sealed class IsometricReferenceFrame : IMovementReferenceFrame
 
 | Type | Namespace | Purpose | Built-in implementation |
 | :--- | :--- | :--- | :--- |
-| `ICharacterMotor` | `CharacterMotor.Core` | Unified motor contract for input, impulses, teleports, events, and module lifecycle | `CharacterControllerMotor3D`, `RigidbodyMotor3D`, `RigidbodyMotor2D` |
-| `IMotorModule` | `CharacterMotor.Core` | Ordered locomotion hooks (`BeforeVelocitySolve`, `ModifyVelocity`, `AfterMove`) | `MotorModuleBehaviour` (Inspector base class) |
-| `ICharacterInputSource` | `CharacterMotor.Core` | Supplies per-step `MotorInput` snapshots | `LegacyInputSource`, `NewInputSystemSource` |
-| `IMovementReferenceFrame` | `CharacterMotor.Core` | Projects 2D directional input onto the locomotion plane | `TransformReferenceFrame` |
-| `MotorConfigAsset` | `CharacterMotor.Core` | Shared ScriptableObject container for `MotorSettings` | `Default3D`, `DefaultPlatformer2D`, `DefaultTopDown2D` presets |
-| `MotorPipeline` | `CharacterMotor.Core` | Pure C# velocity solver usable directly in headless simulations or EditMode tests | `MotorPipeline` |
+| `ICharacterMotor` | `Haru.Locomotion.Core` | Unified motor contract for input, impulses, teleports, events, and module lifecycle | `CharacterControllerMotor3D`, `RigidbodyMotor3D`, `RigidbodyMotor2D` |
+| `IMotorModule` | `Haru.Locomotion.Core` | Ordered locomotion hooks (`BeforeVelocitySolve`, `ModifyVelocity`, `AfterMove`) | `MotorModuleBehaviour` (Inspector base class) |
+| `ICharacterInputSource` | `Haru.Locomotion.Core` | Supplies per-step `MotorInput` snapshots | `LegacyInputSource`, `NewInputSystemSource` |
+| `IMovementReferenceFrame` | `Haru.Locomotion.Core` | Projects 2D directional input onto the locomotion plane | `TransformReferenceFrame` |
+| `MotorConfigAsset` | `Haru.Locomotion.Core` | Shared ScriptableObject container for `MotorSettings` | `Default3D`, `DefaultPlatformer2D`, `DefaultTopDown2D` presets |
+| `MotorPipeline` | `Haru.Locomotion.Core` | Pure C# velocity solver usable directly in headless simulations or EditMode tests | `MotorPipeline` |
 
 ## Included samples
 
@@ -195,7 +195,7 @@ The package includes EditMode NUnit tests under `Tests/Editor/` runnable from **
 
 ## Troubleshooting and limitations
 
-- **`NewInputSystemSource` is missing from Add Component:** Ensure `com.unity.inputsystem` (`1.0.0+`) is installed. `CharacterMotor.InputSystem.asmdef` only compiles when `CHARACTER_MOTOR_INPUT_SYSTEM` is defined by its `versionDefines`.
+- **`NewInputSystemSource` is missing from Add Component:** Ensure `com.unity.inputsystem` (`1.0.0+`) is installed. `Haru.Locomotion.InputSystem.asmdef` only compiles when `CHARACTER_MOTOR_INPUT_SYSTEM` is defined by its `versionDefines`.
 - **`LegacyInputSource` produces no movement:** Under **Project Settings > Player > Active Input Handling**, set input handling to **Input Manager (Old)** or **Both**, or switch to `NewInputSystemSource`.
 - **Unity gravity settings on `Rigidbody` / `Rigidbody2D` are ignored:** `RigidbodyMotor3D` sets `useGravity = false` and `RigidbodyMotor2D` sets `gravityScale = 0` on `Awake` (and freezes rotation) because `MotorPipeline` owns vertical velocity. Tune gravity through `MotorSettings.gravity`.
 - **Update cadence differs by backend:** `CharacterControllerMotor3D` steps in `Update`, while `RigidbodyMotor3D` and `RigidbodyMotor2D` step in `FixedUpdate`. When calling `motor.SetInput(...)` manually on a Rigidbody motor, call it from `FixedUpdate` or latch one-shot presses until consumed.

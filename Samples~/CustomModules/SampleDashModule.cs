@@ -1,7 +1,7 @@
-using CharacterMotor.Core;
+using Haru.Locomotion.Core;
 using UnityEngine;
 
-namespace CharacterMotor.Samples
+namespace Haru.Locomotion.Samples
 {
     /// <summary>
     /// Example IMotorModule adding a timed directional dash triggered by ActionMask bit 1.

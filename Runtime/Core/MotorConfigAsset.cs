@@ -1,7 +1,7 @@
 using System;
 using UnityEngine;
 
-namespace CharacterMotor.Core
+namespace Haru.Locomotion.Core
 {
     /// <summary>
     /// Barebones base locomotion parameters shared across 2D and 3D motor backends.
@@ -90,7 +90,7 @@ namespace CharacterMotor.Core
     /// <summary>
     /// Optional reusable ScriptableObject holding barebones base motor settings.
     /// </summary>
-    [CreateAssetMenu(fileName = "MotorConfig", menuName = "CharacterMotor/Motor Config", order = 100)]
+    [CreateAssetMenu(fileName = "MotorConfig", menuName = "Haru/Locomotion/Motor Config", order = 100)]
     public class MotorConfigAsset : ScriptableObject
     {
         /// <summary>Shared locomotion settings applied to any motor referencing this asset.</summary>

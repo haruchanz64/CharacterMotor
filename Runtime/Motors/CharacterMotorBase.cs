@@ -1,12 +1,12 @@
 using System;
 using System.Collections.Generic;
-using CharacterMotor.Core;
+using Haru.Locomotion.Core;
 using UnityEngine;
 
-namespace CharacterMotor.Motors
+namespace Haru.Locomotion.Motors
 {
     /// <summary>
-    /// Shared barebones base class for 2D and 3D CharacterMotor backends.
+    /// Shared barebones base class for 2D and 3D Haru.Locomotion backends.
     /// Owns module discovery/registration, input routing, camera reference framing, and events.
     /// </summary>
     public abstract class CharacterMotorBase : MonoBehaviour, ICharacterMotor

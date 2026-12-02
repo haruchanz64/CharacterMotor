@@ -1,9 +1,9 @@
-using CharacterMotor.Core;
-using CharacterMotor.Motors;
+using Haru.Locomotion.Core;
+using Haru.Locomotion.Motors;
 using NUnit.Framework;
 using UnityEngine;
 
-namespace CharacterMotor.Tests
+namespace Haru.Locomotion.Tests
 {
     public sealed class MotorBackendTests
     {

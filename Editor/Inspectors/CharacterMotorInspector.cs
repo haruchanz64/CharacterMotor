@@ -1,13 +1,13 @@
 using System.Collections.Generic;
-using CharacterMotor.Core;
-using CharacterMotor.Editor.UI;
-using CharacterMotor.Motors;
+using Haru.Locomotion.Core;
+using Haru.Locomotion.Editor.UI;
+using Haru.Locomotion.Motors;
 using UnityEditor;
 using UnityEditor.UIElements;
 using UnityEngine;
 using UnityEngine.UIElements;
 
-namespace CharacterMotor.Editor.Inspectors
+namespace Haru.Locomotion.Editor.Inspectors
 {
     /// <summary>
     /// UI Toolkit custom inspector for <see cref="CharacterMotorBase"/> subclasses,
@@ -134,7 +134,7 @@ namespace CharacterMotor.Editor.Inspectors
         /// <param name="target">VisualElement to receive the stylesheet.</param>
         internal static void AttachStyles(VisualElement target)
         {
-            const string pkgPath = "Packages/com.haruchanz64.character-motor/Editor/UI/CharacterMotorStyles.uss";
+            const string pkgPath = "Packages/com.haruchanz64.locomotion/Editor/UI/CharacterMotorStyles.uss";
             var sheet = AssetDatabase.LoadAssetAtPath<StyleSheet>(pkgPath);
             if (sheet == null)
             {

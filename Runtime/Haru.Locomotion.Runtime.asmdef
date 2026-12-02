@@ -1,6 +1,6 @@
 {
-  "name": "CharacterMotor.Runtime",
-  "rootNamespace": "CharacterMotor",
+  "name": "Haru.Locomotion.Runtime",
+  "rootNamespace": "Haru.Locomotion",
   "references": [],
   "includePlatforms": [],
   "excludePlatforms": [],

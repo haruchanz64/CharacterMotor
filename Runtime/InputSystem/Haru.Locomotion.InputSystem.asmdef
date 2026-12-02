@@ -1,8 +1,8 @@
 {
-  "name": "CharacterMotor.InputSystem",
-  "rootNamespace": "CharacterMotor.InputSystemBridge",
+  "name": "Haru.Locomotion.InputSystem",
+  "rootNamespace": "Haru.Locomotion.InputSystemBridge",
   "references": [
-    "CharacterMotor.Runtime",
+    "Haru.Locomotion.Runtime",
     "Unity.InputSystem"
   ],
   "includePlatforms": [],

@@ -1,6 +1,6 @@
 # CharacterMotor
 
-Barebones modular character controller framework for Unity 6. It provides minimal locomotion contracts and three swappable physics backends (`CharacterController`, `Rigidbody`, and `Rigidbody2D`), leaving genre-specific mechanics such as dashing, coyote time, crouching, or climbing to developer-written `IMotorModule` plugins.
+Barebones modular character controller framework for Unity. It provides minimal locomotion contracts and three swappable physics backends (`CharacterController`, `Rigidbody`, and `Rigidbody2D`), leaving genre-specific mechanics such as dashing, coyote time, crouching, or climbing to developer-written `IMotorModule` plugins.
 
 ## Features
 

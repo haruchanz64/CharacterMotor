@@ -1,7 +1,7 @@
 using System;
 using UnityEngine;
 
-namespace Haru.Locomotion.Core
+namespace Locomotion.Core
 {
     /// <summary>
     /// Minimal per-frame or per-tick input snapshot passed to any ICharacterMotor.

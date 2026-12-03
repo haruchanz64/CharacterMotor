@@ -1,13 +1,13 @@
 using System.Collections.Generic;
-using Haru.Locomotion.Core;
-using Haru.Locomotion.Editor.UI;
-using Haru.Locomotion.Motors;
+using Locomotion.Core;
+using Locomotion.Editor.UI;
+using Locomotion.Motors;
 using UnityEditor;
 using UnityEditor.UIElements;
 using UnityEngine;
 using UnityEngine.UIElements;
 
-namespace Haru.Locomotion.Editor.Inspectors
+namespace Locomotion.Editor.Inspectors
 {
     /// <summary>
     /// UI Toolkit custom inspector for <see cref="CharacterMotorBase"/> subclasses,

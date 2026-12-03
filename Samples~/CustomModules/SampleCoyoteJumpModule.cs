@@ -1,7 +1,7 @@
-using Haru.Locomotion.Core;
+using Locomotion.Core;
 using UnityEngine;
 
-namespace Haru.Locomotion.Samples
+namespace Locomotion.Samples
 {
     /// <summary>
     /// Example IMotorModule adding coyote time and jump input buffering using MotorState.TimeSinceGrounded.

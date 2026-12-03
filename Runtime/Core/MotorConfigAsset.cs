@@ -1,7 +1,7 @@
 using System;
 using UnityEngine;
 
-namespace Haru.Locomotion.Core
+namespace Locomotion.Core
 {
     /// <summary>
     /// Barebones base locomotion parameters shared across 2D and 3D motor backends.

@@ -1,8 +1,8 @@
-using Haru.Locomotion.Core;
+using Locomotion.Core;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-namespace Haru.Locomotion.InputSystemBridge
+namespace Locomotion.InputSystemBridge
 {
     /// <summary>
     /// Barebones Unity Input System adapter implementing ICharacterInputSource.

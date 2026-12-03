@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace Haru.Locomotion.Core
+namespace Locomotion.Core
 {
     /// <summary>
     /// Modular locomotion extension hook. Implement as a pure C# class registered via motor.AddModule()

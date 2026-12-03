@@ -1,12 +1,12 @@
 using System.Collections.Generic;
-using Haru.Locomotion.Core;
-using Haru.Locomotion.Editor.Inspectors;
-using Haru.Locomotion.Motors;
+using Locomotion.Core;
+using Locomotion.Editor.Inspectors;
+using Locomotion.Motors;
 using UnityEditor;
 using UnityEngine;
 using UnityEngine.UIElements;
 
-namespace Haru.Locomotion.Editor.UI
+namespace Locomotion.Editor.UI
 {
     /// <summary>
     /// Lean UI Toolkit debugger displaying live state and toggleable IMotorModule pipelines
@@ -68,7 +68,7 @@ namespace Haru.Locomotion.Editor.UI
             badgeRow.Add(_dimensionBadge);
             topCard.Add(badgeRow);
 
-            _telemetryLabel = new Label("Enter Play Mode with an active Haru.Locomotion component.");
+            _telemetryLabel = new Label("Enter Play Mode with an active Locomotion component.");
             _telemetryLabel.AddToClassList("cm-mono");
             _telemetryLabel.style.marginTop = 6f;
             topCard.Add(_telemetryLabel);

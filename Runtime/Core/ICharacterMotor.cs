@@ -2,10 +2,10 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Haru.Locomotion.Core
+namespace Locomotion.Core
 {
     /// <summary>
-    /// Unified contract implemented by all Haru.Locomotion backends (3D CharacterController,
+    /// Unified contract implemented by all Locomotion backends (3D CharacterController,
     /// 3D Rigidbody, 2D Rigidbody2D, or custom developer motors).
     /// </summary>
     public interface ICharacterMotor

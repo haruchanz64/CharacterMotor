@@ -1,8 +1,8 @@
 {
-  "name": "Haru.Locomotion.Editor",
-  "rootNamespace": "Haru.Locomotion.Editor",
+  "name": "Locomotion.Editor",
+  "rootNamespace": "Locomotion.Editor",
   "references": [
-    "Haru.Locomotion.Runtime"
+    "Locomotion.Runtime"
   ],
   "includePlatforms": [
     "Editor"

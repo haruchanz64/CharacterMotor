@@ -1,7 +1,7 @@
-using Haru.Locomotion.Core;
+using Locomotion.Core;
 using UnityEngine;
 
-namespace Haru.Locomotion.Input
+namespace Locomotion.Input
 {
     /// <summary>
     /// Barebones Legacy Input Manager adapter implementing ICharacterInputSource.

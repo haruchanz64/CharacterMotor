@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace Haru.Locomotion.Core
+namespace Locomotion.Core
 {
     /// <summary>
     /// Mutable per-step context passed through every enabled IMotorModule during a tick.

@@ -1,9 +1,9 @@
-using Haru.Locomotion.Core;
-using Haru.Locomotion.Motors;
+using Locomotion.Core;
+using Locomotion.Motors;
 using UnityEditor;
 using UnityEngine;
 
-namespace Haru.Locomotion.Editor.Utilities
+namespace Locomotion.Editor.Utilities
 {
     /// <summary>
     /// Hierarchy creation menu items under <c>GameObject/CharacterMotor</c> for spawning preconfigured 2D and 3D motor rigs.

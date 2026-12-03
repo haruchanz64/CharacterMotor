@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace Haru.Locomotion.Core
+namespace Locomotion.Core
 {
     /// <summary>
     /// Converts 2D directional input into a world-space movement vector.

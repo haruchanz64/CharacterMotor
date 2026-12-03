@@ -1,7 +1,7 @@
-using Haru.Locomotion.Core;
+using Locomotion.Core;
 using UnityEngine;
 
-namespace Haru.Locomotion.Motors
+namespace Locomotion.Motors
 {
     /// <summary>
     /// Barebones 3D motor backend built on Unity's CharacterController.

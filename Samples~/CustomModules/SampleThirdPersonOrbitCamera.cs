@@ -1,8 +1,8 @@
-using Haru.Locomotion.Core;
-using Haru.Locomotion.Motors;
+using Locomotion.Core;
+using Locomotion.Motors;
 using UnityEngine;
 
-namespace Haru.Locomotion.Samples
+namespace Locomotion.Samples
 {
     /// <summary>
     /// Barebones third-person orbit camera that follows a target and assigns itself

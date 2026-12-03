@@ -1,11 +1,11 @@
 {
-  "name": "Haru.Locomotion.Editor.Tests",
-  "rootNamespace": "Haru.Locomotion.Tests",
+  "name": "Locomotion.Editor.Tests",
+  "rootNamespace": "Locomotion.Tests",
   "references": [
     "UnityEngine.TestRunner",
     "UnityEditor.TestRunner",
-    "Haru.Locomotion.Runtime",
-    "Haru.Locomotion.Editor"
+    "Locomotion.Runtime",
+    "Locomotion.Editor"
   ],
   "includePlatforms": [
     "Editor"

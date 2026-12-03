@@ -1,9 +1,9 @@
 using System.Collections.Generic;
-using Haru.Locomotion.Core;
+using Locomotion.Core;
 using NUnit.Framework;
 using UnityEngine;
 
-namespace Haru.Locomotion.Tests
+namespace Locomotion.Tests
 {
     public sealed class MotorPipelineTests
     {

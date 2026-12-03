@@ -1,7 +1,7 @@
 {
   "name": "com.haruchanz64.locomotion",
   "version": "1.0.1",
-  "displayName": "Haru Locomotion",
+  "displayName": "Locomotion",
   "description": "Modular Unity character controller with swappable CharacterController, Rigidbody, and Rigidbody2D backends, pluggable movement modules, and a UI Toolkit debugger.",
   "unity": "6000.0",
   "license": "MIT",
@@ -23,7 +23,7 @@
   },
   "samples": [
     {
-      "displayName": "Haru Locomotion",
+      "displayName": "Locomotion",
       "description": "Modular Unity character controller with swappable CharacterController, Rigidbody, and Rigidbody2D backends, pluggable movement modules, and a UI Toolkit debugger.",
       "path": "Samples~/CustomModules"
     }

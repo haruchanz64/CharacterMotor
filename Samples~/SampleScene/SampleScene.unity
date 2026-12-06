@@ -564,7 +564,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e264ef4f88b27fc4f815a1eeb7d33bd7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  configAsset: {fileID: 0}
+  configAsset: {fileID: 11400000, guid: d1000003000040008000000000000003, type: 2}
   referenceTransform: {fileID: 100001}
   autoDiscoverComponents: 1
 --- !u!114 &500004

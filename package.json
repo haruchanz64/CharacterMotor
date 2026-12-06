@@ -24,13 +24,8 @@
   "samples": [
           {
             "displayName": "Sample Scene",
-            "description": "Ready-to-play 3D SampleScene with CharacterControllerMotor3D, LegacyInputSource, ground/step geometry, camera follow, and telemetry HUD.",
+            "description": "Ready-to-play 3D SampleScene with CharacterControllerMotor3D plus bundled coyote jump, dash, sprint, and camera sample scripts.",
             "path": "Samples~/SampleScene"
-          },
-          {
-            "displayName": "Custom Modules \u0026 Cameras",
-            "description": "Sample coyote jump, dash, sprint modifier modules, and first/third-person camera controllers.",
-            "path": "Samples~/CustomModules"
           }
         ]
 }

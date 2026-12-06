@@ -1,4 +1,4 @@
-# unity-character-locomotion
+# CharacterMotor
 
 Barebones modular character controller framework for Unity. It provides minimal locomotion contracts and three swappable physics backends (`CharacterController`, `Rigidbody`, and `Rigidbody2D`), leaving genre-specific mechanics such as dashing, coyote time, crouching, or climbing to developer-written `IMotorModule` plugins.
 
@@ -29,7 +29,7 @@ Barebones modular character controller framework for Unity. It provides minimal 
 3. Enter:
 
 ```text
-https://github.com/haruchanz64/unity-character-locomotion.git
+https://github.com/haruchanz64/CharacterMotor.git
 ```
 
 ### Local package
@@ -39,7 +39,7 @@ Add the package path to `Packages/manifest.json`:
 ```json
 {
   "dependencies": {
-    "com.haruchanz64.character-locomotion": "file:../Plugins/unity-character-locomotion"
+    "com.haruchanz64.character-motor": "file:../Plugins/CharacterMotor"
   }
 }
 ```

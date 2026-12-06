@@ -1,7 +1,7 @@
 {
-  "name": "com.haruchanz64.character-locomotion",
+  "name": "com.haruchanz64.character-motor",
   "version": "1.0.1",
-  "displayName": "Locomotion",
+  "displayName": "CharacterMotor",
   "description": "Modular Unity character controller with swappable CharacterController, Rigidbody, and Rigidbody2D backends, pluggable movement modules, and a UI Toolkit debugger.",
   "unity": "6000.0",
   "license": "MIT",

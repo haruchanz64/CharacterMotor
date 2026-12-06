@@ -1,4 +1,4 @@
-# Locomotion
+# unity-character-locomotion
 
 Barebones modular character controller framework for Unity. It provides minimal locomotion contracts and three swappable physics backends (`CharacterController`, `Rigidbody`, and `Rigidbody2D`), leaving genre-specific mechanics such as dashing, coyote time, crouching, or climbing to developer-written `IMotorModule` plugins.
 

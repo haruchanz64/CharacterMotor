@@ -1,31 +1,36 @@
 {
-  "name": "com.haruchanz64.character-locomotion",
-  "version": "1.0.1",
-  "displayName": "Locomotion",
-  "description": "Modular Unity character controller with swappable CharacterController, Rigidbody, and Rigidbody2D backends, pluggable movement modules, and a UI Toolkit debugger.",
-  "unity": "6000.0",
-  "license": "MIT",
-  "keywords": [
-    "character-controller",
-    "movement",
-    "rigidbody",
-    "rigidbody2d",
-    "2d",
-    "3d",
-    "modular",
-    "framework",
-    "ui-toolkit",
-    "unity-tool"
-  ],
-  "author": {
-    "name": "haruchanz64",
-    "url": "https://haruchanz64.github.io"
-  },
-  "samples": [
-    {
-      "displayName": "Locomotion",
-      "description": "Modular Unity character controller with swappable CharacterController, Rigidbody, and Rigidbody2D backends, pluggable movement modules, and a UI Toolkit debugger.",
-      "path": "Samples~/CustomModules"
-    }
-  ]
+  "name":  "com.haruchanz64.character-locomotion",
+  "version":  "1.0.1",
+  "displayName":  "Locomotion",
+  "description":  "Modular Unity character controller with swappable CharacterController, Rigidbody, and Rigidbody2D backends, pluggable movement modules, and a UI Toolkit debugger.",
+  "unity":  "6000.0",
+  "license":  "MIT",
+  "keywords":  [
+          "character-controller",
+          "movement",
+          "rigidbody",
+          "rigidbody2d",
+          "2d",
+          "3d",
+          "modular",
+          "framework",
+          "ui-toolkit",
+          "unity-tool"
+        ],
+  "author":  {
+          "name":  "haruchanz64",
+          "url":  "https://haruchanz64.github.io"
+        },
+  "samples":  [
+          {
+            "displayName":  "Sample Scene",
+            "description":  "Ready-to-play 3D SampleScene with CharacterControllerMotor3D, LegacyInputSource, ground/step geometry, camera follow, and telemetry HUD.",
+            "path":  "Samples~/SampleScene"
+          },
+          {
+            "displayName":  "Locomotion",
+            "description":  "Modular Unity character controller with swappable CharacterController, Rigidbody, and Rigidbody2D backends, pluggable movement modules, and a UI Toolkit debugger.",
+            "path":  "Samples~/CustomModules"
+          }
+        ]
 }

@@ -22,7 +22,7 @@ namespace Locomotion.Editor.UI
         private int _selectedIndex;
 
         /// <summary>Opens or focuses the Motor Debugger Editor window.</summary>
-        [MenuItem("Tools/Locomotion/Motor Debugger", false, 130)]
+        [MenuItem("Tools/Character Locomotion/Motor Debugger", false, 130)]
         public static void ShowWindow()
         {
             var window = GetWindow<MotorDebuggerWindow>("Motor Debugger");

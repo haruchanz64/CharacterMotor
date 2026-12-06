@@ -39,7 +39,7 @@ Add the package path to `Packages/manifest.json`:
 ```json
 {
   "dependencies": {
-    "com.haruchanz64.locomotion": "file:../Plugins/unity-character-locomotion"
+    "com.haruchanz64.character-locomotion": "file:../Plugins/unity-character-locomotion"
   }
 }
 ```

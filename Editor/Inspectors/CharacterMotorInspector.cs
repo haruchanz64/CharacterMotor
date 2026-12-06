@@ -134,7 +134,7 @@ namespace Locomotion.Editor.Inspectors
         /// <param name="target">VisualElement to receive the stylesheet.</param>
         internal static void AttachStyles(VisualElement target)
         {
-            const string pkgPath = "Packages/com.haruchanz64.locomotion/Editor/UI/CharacterMotorStyles.uss";
+            const string pkgPath = "Packages/com.haruchanz64.character-locomotion/Editor/UI/CharacterMotorStyles.uss";
             var sheet = AssetDatabase.LoadAssetAtPath<StyleSheet>(pkgPath);
             if (sheet == null)
             {

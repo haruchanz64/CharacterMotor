@@ -1,5 +1,5 @@
 {
-  "name": "com.haruchanz64.locomotion",
+  "name": "com.haruchanz64.character-locomotion",
   "version": "1.0.1",
   "displayName": "Locomotion",
   "description": "Modular Unity character controller with swappable CharacterController, Rigidbody, and Rigidbody2D backends, pluggable movement modules, and a UI Toolkit debugger.",

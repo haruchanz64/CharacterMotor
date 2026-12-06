@@ -8,6 +8,7 @@ namespace Locomotion.Samples.SampleScene
     /// Simple camera follower, pipeline-safe default material fixer, and live telemetry HUD
     /// for the Character Locomotion SampleScene.
     /// </summary>
+    [ExecuteAlways]
     [RequireComponent(typeof(CharacterControllerMotor3D))]
     public sealed class LocomotionSampleSceneController : MonoBehaviour
     {
@@ -17,16 +18,22 @@ namespace Locomotion.Samples.SampleScene
         private CharacterControllerMotor3D _motor;
         private Camera _mainCamera;
 
+        private void OnEnable()
+        {
+            ApplyActiveRenderPipelineDefaultMaterial();
+        }
+
         private void Awake()
         {
+            ApplyActiveRenderPipelineDefaultMaterial();
+            if (!Application.isPlaying) return;
             _motor = GetComponent<CharacterControllerMotor3D>();
             _mainCamera = Camera.main;
-            ApplyActiveRenderPipelineDefaultMaterial();
         }
 
         private void LateUpdate()
         {
-            if (_mainCamera == null) return;
+            if (!Application.isPlaying || _mainCamera == null) return;
             Vector3 desired = transform.position + cameraOffset;
             _mainCamera.transform.position = Vector3.Lerp(
                 _mainCamera.transform.position,
@@ -37,7 +44,7 @@ namespace Locomotion.Samples.SampleScene
 
         private void OnGUI()
         {
-            if (_motor == null) return;
+            if (!Application.isPlaying || _motor == null) return;
             var state = _motor.State;
             GUILayout.BeginArea(new Rect(16f, 16f, 340f, 145f), "Locomotion Sample Scene", GUI.skin.window);
             GUILayout.Label("Controls: WASD / Arrows to Move, Space to Jump");
@@ -50,11 +57,14 @@ namespace Locomotion.Samples.SampleScene
 
         private static void ApplyActiveRenderPipelineDefaultMaterial()
         {
-            var rp = GraphicsSettings.defaultRenderPipeline;
+            var rp = GraphicsSettings.currentRenderPipeline ?? GraphicsSettings.defaultRenderPipeline;
             if (rp == null || rp.defaultMaterial == null) return;
             foreach (var renderer in FindObjectsByType<MeshRenderer>(FindObjectsSortMode.None))
             {
-                if (renderer.sharedMaterial == null || renderer.sharedMaterial.name == "Default-Material")
+                if (renderer.sharedMaterial == null ||
+                    renderer.sharedMaterial.name == "Default-Material" ||
+                    renderer.sharedMaterial.shader == null ||
+                    renderer.sharedMaterial.shader.name == "Hidden/InternalErrorShader")
                 {
                     renderer.sharedMaterial = rp.defaultMaterial;
                 }

@@ -29,7 +29,7 @@ Barebones modular character controller framework for Unity. It provides minimal 
 3. Enter:
 
 ```text
-https://github.com/haruchanz64/Locomotion.git
+https://github.com/haruchanz64/unity-character-locomotion.git
 ```
 
 ### Local package
@@ -39,7 +39,7 @@ Add the package path to `Packages/manifest.json`:
 ```json
 {
   "dependencies": {
-    "com.haruchanz64.locomotion": "file:../Plugins/Locomotion"
+    "com.haruchanz64.locomotion": "file:../Plugins/unity-character-locomotion"
   }
 }
 ```

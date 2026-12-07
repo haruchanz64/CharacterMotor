@@ -35,7 +35,6 @@ namespace Locomotion.Editor
             }
         }
 
-        [MenuItem("Tools/Character Locomotion/Quick Start Guide", false, 131)]
         public static void OpenWindow()
         {
             var window = GetWindow<QuickStartGuideWindow>(true, "Character Locomotion — Quick Start");

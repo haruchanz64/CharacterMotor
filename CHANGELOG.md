@@ -1,11 +1,11 @@
 # Changelog
 
-## [1.0.1] - 2026-11-19
+## [1.0.1] - 2026-04-08
 ### Documentation
 - Expanded `README.md` into a full developer guide covering Requirements, local package setup, `MotorPipeline` execution stages, `ActionMask` usage, AI/event/reference-frame code examples, Extension Contracts table, Included Samples, Testing, and Troubleshooting.
 - Added XML doc comments (`/// <summary>`, `<param>`, `<returns>`, `<inheritdoc/>`) across `Runtime/`, `InputSystem/`, `Editor/`, and `Samples~/` scripts for full IDE IntelliSense coverage.
 
-## [1.0.0] - 2026-01-24
+## [1.0.0] - 2026-02-04
 ### Added
 - Barebones modular locomotion contracts (`ICharacterMotor`, `ICharacterInputSource`, `IMotorModule`, `MotorModuleBehaviour`, `IMovementReferenceFrame`, `MotorConfigAsset`, and `MotorPipeline`).
 - Three physics motor backends (`CharacterControllerMotor3D`, `RigidbodyMotor3D`, and `RigidbodyMotor2D` supporting `Platformer` and `TopDown` modes).

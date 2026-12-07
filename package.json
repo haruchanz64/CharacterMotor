@@ -23,9 +23,9 @@
        },
   "samples": [
           {
-            "displayName": "Sample Scene",
+            "displayName": "Sample",
             "description": "Ready-to-play 3D SampleScene with CharacterControllerMotor3D plus bundled coyote jump, dash, sprint, and camera sample scripts.",
-            "path": "Samples~/SampleScene"
+            "path": "Samples~/Sample"
           }
         ]
 }

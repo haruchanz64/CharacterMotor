@@ -59,7 +59,7 @@ namespace Locomotion.Samples.SampleScene
         {
             var rp = GraphicsSettings.currentRenderPipeline ?? GraphicsSettings.defaultRenderPipeline;
             if (rp == null || rp.defaultMaterial == null) return;
-            foreach (var renderer in FindObjectsByType<MeshRenderer>(FindObjectsSortMode.None))
+            foreach (var renderer in FindObjectsByType<MeshRenderer>())
             {
                 if (renderer.sharedMaterial == null ||
                     renderer.sharedMaterial.name == "Default-Material" ||
